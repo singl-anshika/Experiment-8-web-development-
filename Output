@@ -1,0 +1,32 @@
+
+## Run Command
+
+```bash
+node server.js
+```
+
+## Expected Output
+
+```bash
+Server running on port 3000
+```
+
+## Output Image to Attach
+
+* Terminal showing:
+
+```bash
+Server running on port 3000
+```
+
+* Browser/Postman showing:
+
+```json
+[
+  {
+    "id":1,
+    "title":"Harry Potter",
+    "author":"J.K Rowling"
+  }
+]
+```
