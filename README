@@ -1,0 +1,26 @@
+README – Week 8
+Project Title
+RESTful API using Node.js and Express.js
+
+Description
+This project demonstrates CRUD operations for managing a book collection using Express.js.
+
+Features
+Add books
+View books
+Update books
+Delete books
+
+Technologies Used
+Node.js
+Express.js
+Body Parser
+
+How to Run
+npm install
+node server.js
+API Endpoints
+GET /books
+POST /books
+PUT /books/:id
+DELETE /books/:id
